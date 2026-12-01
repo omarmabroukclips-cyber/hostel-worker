@@ -1,0 +1,6 @@
+{
+  "name": "hostel-meals-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "kv_namespaces": [{ "binding": "KV", "id": "d5af74c5455a4a4e84802cca44c4c0a1" }]
+}
